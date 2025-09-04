@@ -1,6 +1,10 @@
 # DIO - Trilha .NET - Fundamentos
 www.dio.me
 
+## Alterado para .NET 8
+ Alterei DesafioFundamentos/DesafioFundamentos.csproj para NET 8  pois é o SDK 
+ instaldo na minha máquina. Caso não rode na sua é só voltar para NET 6
+
 ## Desafio de projeto
 Para este desafio, você precisará usar seus conhecimentos adquiridos no módulo de fundamentos, da trilha .NET da DIO.
 
